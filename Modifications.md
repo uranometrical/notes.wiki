@@ -1,10 +1,10 @@
 Index of all documented Minecraft modifications.
 
-# Clients
+### Clients
 - [Lunar Client](Clients/Lunar-Client) - The leading PvP client.
 
-# Forge Mods
+### Forge Mods
 
-# Fabric Mods
+### Fabric Mods
 
-# Misc. Information
+### Misc. Information
