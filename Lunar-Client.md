@@ -1,6 +1,7 @@
 # Lunar Client
 - Website: https://www.lunarclient.com/
 - Supported Versions: 1.7, 1.8, 1.12, 1.16, 1.17, 1.18 (Snapshots)
+- FOSS status: Closed-source, source code modifications disallowed.
 
 ## Articles
 ### [Lunar Tab List Display](Lunar-Client-Tab-List-Display)
