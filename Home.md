@@ -3,3 +3,6 @@ Welcome to `uranometrical/notes`, a community-sourced compendium of information 
 
 ### License
 The usage of this information, as well as contributing to this wiki, means you agree to our [license](https://github.com/Uranometrical/notes/blob/master/LICENSE). All released information is licensed under the _Creative Commons Zero v1.0 Universal_ license. In short, everything is released to the public domain—hands-free.
+
+## What's all the info?
+Almost everything can be found in various pages accessed through our [modification index](Modifications).
