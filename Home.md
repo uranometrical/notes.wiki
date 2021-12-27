@@ -1,3 +1,5 @@
+# This wiki is no longer updated. The repository is frequently updated, but changes are reflected over [here](https://tomat.dev/projects/uranometrical-notes/home) in order to utilize YAML metadata.
+
 ---
 title: Home
 ---
